@@ -1,0 +1,6 @@
+* [Hyperdog](https://github.com/NDHANA94/hyperdog_ros2)
+* [Dingo](https://github.com/Yerbert/DingoQuadruped)
+* [OpenDog](https://github.com/XRobots/openDogV3)
+* [K3lso](https://discourse.ros.org/t/k3lso-quadruped/18994)
+* [ylo-2](https://github.com/elpimous/ylo-2)
+* [MAB Robotics](https://www.mabrobotics.pl/robotics/honey-badger)
