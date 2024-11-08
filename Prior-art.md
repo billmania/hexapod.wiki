@@ -1,6 +1,6 @@
 * [Hyperdog](https://github.com/NDHANA94/hyperdog_ros2)
 * [Open Source Robot Dog](https://wilsonfabrication.com/open-source-robot-dog/)
-    * unusual joints
+    * rolling contact joints with capstan drive
 * [Stanley](https://hackaday.io/project/176726-stanley-the-capstan-based-quadruped-kit)
   * quadruped with capstan drive joints
 * [Dingo](https://github.com/Yerbert/DingoQuadruped)
