@@ -1,4 +1,6 @@
 * [Hyperdog](https://github.com/NDHANA94/hyperdog_ros2)
+* [Open Source Robot Dog](https://wilsonfabrication.com/open-source-robot-dog/)
+    * unusual joints
 * [Dingo](https://github.com/Yerbert/DingoQuadruped)
 * [OpenDog](https://github.com/XRobots/openDogV3)
     * cycloidal drives
