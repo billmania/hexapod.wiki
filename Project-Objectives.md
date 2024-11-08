@@ -1,7 +1,8 @@
-Have Fun
-Remain Friends 
-Stay Calm 
-Learn new stuff 
+1. Have Fun
+1. Remain Friends 
+1. Stay Calm 
+1. Learn new stuff 
+
 
 * need to decide scale
 * budget
