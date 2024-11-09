@@ -2,5 +2,7 @@ The hardware and software components for a small-ish quadruped robot, capable of
 
 [Prior art](https://github.com/billmania/quadruped/wiki/Prior-art)
 
-[Project Objectives ](https://github.com/billmania/quadruped/wiki/Project-Objectives)
+[Project Objectives](https://github.com/billmania/quadruped/wiki/Project-Objectives)
+
+[Requirements](https://github.com/billmania/quadruped/wiki/Requirements)
 
