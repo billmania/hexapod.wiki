@@ -10,6 +10,6 @@
     * mass
     * power 
 * Technical Questions 
-  * Do we need compliance at all the joints to prevent damage?  How much and where?  
+  * Using the following definition of the adjective "compliant": Yielding; bending; pliant; submissive, as applied to the robot's joints, which joints must be compliant and in what amount? 
  
 
