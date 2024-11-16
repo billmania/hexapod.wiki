@@ -1,6 +1,6 @@
 * [Open Source Robot Dog](https://wilsonfabrication.com/open-source-robot-dog/)
-    * preferred hardware design because of rolling contact joints with capstan drive
-    * preferred because it's a currently active project
+    * preferred hardware design because of [Rolling Contact Joints](https://www.frontiersin.org/journals/robotics-and-ai/articles/10.3389/frobt.2023.1164660/full) and [Capstan Drive](https://www.aaedmusa.com/projects/capstandrive)
+    * preferred because the project is currently active
     * preferred for lots of learning opportunities
 * [Hyperdog](https://github.com/NDHANA94/hyperdog_ros2)
     * preferred as a software reference because of ROS2 and micro-ROS
