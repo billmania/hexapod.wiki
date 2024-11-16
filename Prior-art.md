@@ -2,6 +2,7 @@
     * preferred hardware design because of [Rolling Contact Joints](https://www.frontiersin.org/journals/robotics-and-ai/articles/10.3389/frobt.2023.1164660/full) and [Capstan Drive](https://www.aaedmusa.com/projects/capstandrive)
       * [MiniHyQ](https://iit-dlslab.github.io/papers/khan15tepra.pdf)
       * [Control … Rolling Contact Joints …](https://www.frontiersin.org/journals/robotics-and-ai/articles/10.3389/frobt.2023.1164660/full)
+      * [Forward kinematics](https://ucb-ee106.github.io/ee106a_jupyterbook/ForwardKinematics.html)
     * preferred because the project is currently active
     * preferred for lots of learning opportunities
 * [Hyperdog](https://github.com/NDHANA94/hyperdog_ros2)
