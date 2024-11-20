@@ -45,6 +45,14 @@
 |Teensy 4.2||3
 |-
 |Arduino||several
+|-
+! Other sensors
+|-
+!Type!!Quantity
+|-
+|2D LiDAR||4
+|-
+|depth camera||2
 |}
 
 == Material ==
