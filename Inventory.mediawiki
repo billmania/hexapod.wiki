@@ -1,0 +1,42 @@
+== Items in inventory ==
+{|
+|+ Parts in inventory
+|-
+! Steppers
+|-
+!Model!!Voltage!!Torque!!Quantity
+|-
+|Kysan 1124090||12||?||4
+|-
+|Folger Technologies||12||2.6 kg/cm||4
+|-
+|Folger Technologies||12||5.3 kg/cm||1
+|-
+! Motors w/ encoders
+|-
+!Model!!Voltage!!Torque!!RPM!!Quantity
+|-
+|unknown||12||?||?||4
+|-
+|Henkwell HG372F260HE12-052||12||?||115||4
+|-
+! Shaft encoders
+|-
+!Model!!Resolution!!Quantity
+|-
+|?||1024||2
+|-
+! Batteries
+|-
+!Model!!Voltage!!Amp-Hrs!!Max current draw!!Quantity
+|-
+|Powerizer LF-LA12V25AH||12||25||50||1
+
+|}
+
+== Material ==
+
+=== Sheet metal ===
+
+45cm x 31cm x 1cm aluminum plate
+
