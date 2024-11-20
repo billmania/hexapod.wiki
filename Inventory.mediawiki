@@ -31,7 +31,20 @@
 !Model!!Voltage!!Amp-Hrs!!Max current draw!!Quantity
 |-
 |Powerizer LF-LA12V25AH||12||25||50||1
-
+|-
+! Computers
+|-
+!Model!!Quantity
+|-
+|Jetson Nano||2
+|-
+|Jetson TX2||1
+|-
+|Raspberry Pi 4B||2
+|-
+|Teensy 4.2||3
+|-
+|Arduino||several
 |}
 
 == Material ==
