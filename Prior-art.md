@@ -14,7 +14,7 @@
 * [K3lso](https://discourse.ros.org/t/k3lso-quadruped/18994)
 * [ylo-2](https://github.com/elpimous/ylo-2)
 * [MAB Robotics](https://www.mabrobotics.pl/robotics/honey-badger)
-* [q8bot]https://github.com/EricYufengWu/q8bot
+* [q8bot](https://github.com/EricYufengWu/q8bot)
     * miniature Quadruped 
 
 ## Reference documents
