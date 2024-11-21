@@ -1,29 +1,24 @@
+## Project objectives
+
 1. Have Fun
 1. Remain Friends 
 1. Stay Calm 
 1. Learn new stuff
 1. Be responsible with resource consumption
-
-* Project Questions 
-  * need to decide scale
-  * budget
-    * $'s 
-    * mass
-    * power 
-* Technical Questions 
-  * Using the following definition of the adjective "compliant": Yielding; bending; pliant; submissive, as applied to the robot's joints, which joints must be compliant and in what amount? 
  
-Performance Objectives
+## Robot performance requirements
 
-Looking for a vehicle that can autonomously navigate the inside of a residence or office. 
-While doing that - able to cross over thresholds (wood to carpet) 
-Exclude able to open/close door
-Navigate stairs (up and down)
-Navigate stairs to get from the inside to the outside and can ambulate around grass/concrete/etc.
+1. Autonomous motion while avoiding obstacles
+1. Navigate the interior of a typical home or office
+1. Traverse thresholds between different areas of an interior space
+1. Traverse, in both directions, stairways designed for humans
+1. Navigate dry outdoor areas, with up to a 5° slope, consisting of firm grass, gravel, or shallow snow
+1. Tolerant of 360° rolls about any axis
+1. Operate for at least 30 minutes without a recharge
+1. Maximum cost for all materials and components of $2,500
+1. Appropriate level of compliance and safety
+1. Suitable as an educational and research robotics platform for upper-level high school students
 
-What if..
-  Come up with a design that simple enough and cost constrained enough to give as a project to high school students. 
-  An educational platform
-  
+* Using the following definition of the adjective "compliant": Yielding; bending; pliant; submissive, as applied to the robot's joints.
 
 
