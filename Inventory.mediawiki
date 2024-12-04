@@ -40,9 +40,9 @@
 |-
 |Jetson TX2||1
 |-
-|Raspberry Pi 4B||2
+|Raspberry Pi 4B||3
 |-
-|Teensy 4.2||3
+|Teensy 4.1||4
 |-
 |Arduino||several
 |-
