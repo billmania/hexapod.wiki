@@ -16,4 +16,6 @@ Dyneema Dynamica DM20 3mm braided
 
 ## Servoes
 
-[Dyanmixel XL330](https://www.robotis.us/dynamixel-xl330-m077-t/) 
+[Dynamixel XL330](https://www.robotis.us/dynamixel-xl330-m077-t/) 
+
+[Dynamixel Shield](https://emanual.robotis.com/docs/en/parts/interface/dynamixel_shield/)
