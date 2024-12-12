@@ -13,3 +13,7 @@
 ## Rope
 
 Dyneema Dynamica DM20 3mm braided
+
+## Servoes
+
+[Dyanmixel XL330](https://www.robotis.us/dynamixel-xl330-m077-t/) 
