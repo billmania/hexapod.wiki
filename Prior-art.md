@@ -22,6 +22,7 @@
 
 ## Reference documents
 
+* [ros2_control](https://control.ros.org/jazzy/doc/getting_started/getting_started.html) for controlling joints
 * [MiniHyQ](https://iit-dlslab.github.io/papers/khan15tepra.pdf)
 * [Control … Rolling Contact Joints …](https://www.frontiersin.org/journals/robotics-and-ai/articles/10.3389/frobt.2023.1164660/full)
 * [Forward kinematics](https://ucb-ee106.github.io/ee106a_jupyterbook/ForwardKinematics.html)
