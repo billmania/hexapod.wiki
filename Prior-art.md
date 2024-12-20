@@ -4,6 +4,8 @@
       
     * preferred because the project is currently active
     * preferred for lots of learning opportunities
+* [OpenQuadruped](https://github.com/adham-elarabawy/open-quadruped)
+* [champ quadruped controller](https://github.com/chvmp/champ)
 * [Hyperdog](https://github.com/NDHANA94/hyperdog_ros2)
     * preferred as a software reference because of ROS2 and micro-ROS
 * [Stanley](https://hackaday.io/project/176726-stanley-the-capstan-based-quadruped-kit)
